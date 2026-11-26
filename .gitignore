@@ -1,0 +1,27 @@
+
+# Python environment
+new_env/
+plant_env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private credentials
+.env
+config.py
+
+# Uploaded images
+static/uploads/
+uploads/
+
+# Dataset files
+dataset/
+*.zip
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
+model/plant_disease_model.keras
